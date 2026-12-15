@@ -12,7 +12,9 @@
   <a href="https://www.zinisolutions.com.br/#contato">Contato</a>
 </p>
 
-Sou **Vinícius Tomazini**, fundador da **Zini Solutions**. Ajudo pequenas empresas a transformar rotinas de orçamento, atendimento e gestão em sistemas que a equipe pode usar no dia a dia.
+Sou **Vinícius Tomazini**, fundador da **Zini Solutions**. Combino **engenharia de software, inteligência artificial e automação** para desenvolver soluções digitais que atendam empresas de diferentes setores.
+
+Crio **sistemas, plataformas SaaS, aplicações web, chatbots e agentes de IA** alinhados aos processos e objetivos de cada empresa. Da automação de rotinas à criação de produtos digitais, busco transformar desafios de negócio em soluções funcionais, seguras e preparadas para crescer.
 
 ## 💻 O que a Zini Solutions desenvolve
 
