@@ -1,12 +1,18 @@
-# Zini Solutions
+<h1 align="center">
+  <a href="https://www.zinisolutions.com.br/">
+    <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0%3A102447%2C55%3A174477%2C100%3A246D52&amp;height=190&amp;section=header&amp;text=Zini%20Solutions&amp;fontColor=FFFFFF&amp;fontSize=50&amp;fontAlignY=36" alt="Zini Solutions" width="100%">
+  </a>
+</h1>
 
-**Sistemas sob medida, automação de processos e inteligência artificial aplicada.**
+<p align="center"><strong>Sistemas sob medida · Automação de processos · IA aplicada</strong></p>
 
-Sou **Vinícius Tomazini**, fundador da Zini Solutions. Desenvolvo sistemas web para pequenas empresas que precisam reduzir tarefas manuais, integrar ferramentas ou transformar processos que hoje dependem de planilhas.
+<p align="center">
+  <a href="https://www.zinisolutions.com.br/">Site da Zini Solutions</a> ·
+  <a href="https://www.zinisolutions.com.br/portfolio">Portfólio</a> ·
+  <a href="https://www.zinisolutions.com.br/#contato">Contato</a>
+</p>
 
-[Conheça a Zini Solutions](https://www.zinisolutions.com.br/) · [Veja o portfólio](https://www.zinisolutions.com.br/portfolio)
-
----
+Sou **Vinícius Tomazini**, fundador da **Zini Solutions**. Ajudo pequenas empresas a transformar rotinas de orçamento, atendimento e gestão em sistemas que a equipe pode usar no dia a dia.
 
 ## 💻 O que a Zini Solutions desenvolve
 
@@ -33,14 +39,15 @@ Site para apresentar o negócio e facilitar o acesso aos canais de atendimento. 
 
 [Veja os cases da Zini Solutions](https://www.zinisolutions.com.br/portfolio)
 
-## 👨‍💻 Sobre mim
+## 📊 Atividade no GitHub
 
-Curso Engenharia de Software e faço pós-graduação em Cibersegurança. Também atuo há cerca de nove anos em P&D e Assuntos Regulatórios na indústria farmacêutica. Essa experiência orienta meu trabalho com fluxos que exigem rastreabilidade, controle de documentos e revisão humana.
-
-**Tecnologias** · Next.js, React, TypeScript, Node.js, Python, PostgreSQL, Docker e GitHub.
-
----
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=viniciustomazini&amp;locale=pt-br&amp;bg_color=101E34&amp;title_color=96E3AC&amp;text_color=E5EEF8&amp;icon_color=7BB6FF&amp;border_color=2F4C71&amp;border_radius=12&amp;show_icons=true&amp;hide_rank=true&amp;custom_title=Atividade%20no%20GitHub" alt="Estatísticas públicas de atividade de Vinícius Tomazini no GitHub">
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=viniciustomazini&amp;locale=pt-br&amp;bg_color=101E34&amp;title_color=96E3AC&amp;text_color=E5EEF8&amp;icon_color=7BB6FF&amp;border_color=2F4C71&amp;border_radius=12&amp;layout=compact&amp;langs_count=5&amp;custom_title=Linguagens%20p%C3%BAblicas" alt="Linguagens mais usadas nos repositórios públicos de Vinícius Tomazini">
+</p>
 
 ## 🤝 Contato
 
 [Fale com a Zini Solutions](https://www.zinisolutions.com.br/#contato) · [contato@zinisolutions.com.br](mailto:contato@zinisolutions.com.br)
+
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0%3A102447%2C55%3A174477%2C100%3A246D52&amp;height=90&amp;section=footer" alt="" width="100%"></p>
