@@ -18,8 +18,14 @@ Sou **Vinícius Tomazini**, fundador da **Zini Solutions**. Ajudo pequenas empre
 
 - **Sistemas e integrações** para reunir dados, aplicar regras de negócio e automatizar tarefas como a geração de propostas.
 - **Produtos SaaS** para organizar rotinas de operação, atendimento e gestão.
-- **IA aplicada** a fluxos como análise de documentos, com revisão humana quando o processo exige validação.
 - **Sites e vitrines digitais** para apresentar serviços e facilitar o contato com clientes.
+
+## 🤖 Chatbots e agentes de IA
+
+- **Chatbots personalizados** para sites e canais de atendimento. Usam o catálogo, os serviços, as regras e o tom da empresa para responder dúvidas, orientar clientes e encaminhar casos à equipe.
+- **Agentes de IA** para qualificar leads, organizar solicitações e executar etapas como consultar uma agenda ou registrar contatos no CRM, conforme as integrações do projeto.
+
+A IA também pode apoiar a análise de documentos e a extração de informações, com revisão humana quando o processo exige validação.
 
 ## 🚀 Projetos em destaque
 
