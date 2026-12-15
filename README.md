@@ -1,29 +1,46 @@
-# Vinícius Tomazini
+# Zini Solutions
 
-**Engenheiro de Software · Fundador da Zini Solutions**
+**Sistemas sob medida, automação de processos e inteligência artificial aplicada.**
 
-Desenvolvo sistemas web sob medida e produtos SaaS para substituir planilhas, automatizar tarefas e integrar ferramentas. Aplico IA a fluxos de trabalho como análise de documentos e levo segurança de aplicações em conta no desenvolvimento. Atualmente, curso Engenharia de Software e faço pós-graduação em Cibersegurança.
-
-Também atuo em P&D e Assuntos Regulatórios na indústria farmacêutica, com cerca de nove anos de experiência na área. Essa trajetória influencia como projeto fluxos de software que exigem rastreabilidade, controle de documentos e revisão humana.
-
-## Projetos em destaque
-
-- **[ZiniPetFlow](https://petflow.zinisolutions.com.br/)** — SaaS de gestão para pet shops com agenda de banho e tosa, cadastro de tutores e pets e Portal do Tutor.
-- **[JC Representações](https://www.zinisolutions.com.br/#portfolio)** — sistema de orçamentos que aplica as regras comerciais da empresa e gera propostas em PDF. A operação passou a preparar orçamentos em menos de dois minutos, segundo o cliente.
+Sou **Vinícius Tomazini**, fundador da Zini Solutions. Desenvolvo sistemas web para pequenas empresas que precisam reduzir tarefas manuais, integrar ferramentas ou transformar processos que hoje dependem de planilhas.
 
 [Conheça a Zini Solutions](https://www.zinisolutions.com.br/) · [Veja o portfólio](https://www.zinisolutions.com.br/portfolio)
 
-## Áreas de atuação
+---
 
-- **Engenharia de software** — desenvolvimento full stack, APIs, bancos de dados e produtos SaaS.
-- **Inteligência artificial** — integração de modelos de linguagem, análise de dados e desenvolvimento de agentes para automação.
-- **Cibersegurança** — estudos em segurança de aplicações web, autenticação e controle de acesso.
+## 💻 O que a Zini Solutions desenvolve
 
-## Tecnologias
+- **Sistemas e integrações** para reunir dados, aplicar regras de negócio e automatizar tarefas como a geração de propostas.
+- **Produtos SaaS** para organizar rotinas de operação, atendimento e gestão.
+- **IA aplicada** a fluxos como análise de documentos, com revisão humana quando o processo exige validação.
+- **Sites e vitrines digitais** para apresentar serviços e facilitar o contato com clientes.
 
-**Front-end** · React, Next.js, TypeScript, HTML e CSS  
-**Back-end e dados** · Node.js, Express, Python, PostgreSQL e MongoDB  
-**IA** · API da OpenAI e TensorFlow  
-**Ferramentas e infraestrutura** · Docker, Linux, AWS e Git/GitHub
+## 🚀 Projetos em destaque
 
-**Idiomas** · Português nativo e inglês fluente
+### JC Representações · Sistema de orçamentos
+
+O sistema reúne regras comerciais, dados de produtos e geração de propostas em PDF. Segundo o cliente, o orçamento passou a ficar pronto em **menos de dois minutos**.
+
+### ZiniPetFlow · Produto próprio
+
+SaaS de gestão para pet shops, com agenda de banho e tosa, cadastro de tutores e pets e Portal do Tutor.
+
+[Veja a demonstração do ZiniPetFlow](https://petflow.zinisolutions.com.br/cadastro#demonstracao)
+
+### Nathy Pet House · Vitrine digital
+
+Site para apresentar o negócio e facilitar o acesso aos canais de atendimento. A equipe relata que a facilidade de acesso ajudou na captação de clientes.
+
+[Veja os cases da Zini Solutions](https://www.zinisolutions.com.br/portfolio)
+
+## 👨‍💻 Sobre mim
+
+Curso Engenharia de Software e faço pós-graduação em Cibersegurança. Também atuo há cerca de nove anos em P&D e Assuntos Regulatórios na indústria farmacêutica. Essa experiência orienta meu trabalho com fluxos que exigem rastreabilidade, controle de documentos e revisão humana.
+
+**Tecnologias** · Next.js, React, TypeScript, Node.js, Python, PostgreSQL, Docker e GitHub.
+
+---
+
+## 🤝 Contato
+
+[Fale com a Zini Solutions](https://www.zinisolutions.com.br/#contato) · [contato@zinisolutions.com.br](mailto:contato@zinisolutions.com.br)
